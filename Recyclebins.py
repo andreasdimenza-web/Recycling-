@@ -11,7 +11,7 @@ recyclable = [
     # Plastic
     "beverage bottles", "shampoo bottles", "soap bottles",
     "detergent bottles", "cds", "dvd cases", "plastic bags",
-    "bubble wrap", "ziplock bags", "bread bags",po
+    "bubble wrap", "ziplock bags", "bread bags",
 
     # Glasso
     "glass bottles", "food jars", "cosmetic bottles",
